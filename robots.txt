@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
 Disallow: /admin.html
-Sitemap: https://jabopremoldados.com.br/sitemap.xml
